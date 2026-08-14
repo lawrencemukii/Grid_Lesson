@@ -119,3 +119,56 @@ footer {
 
     color: #fff;
 }
+
+/*tablet*/
+@media screen and (max-width: 786px) {
+    header{
+        grid-template-columns: 1fr;
+    }
+
+    a{
+        padding-left: 0px;
+    }
+
+    .hero{
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    nav{
+        text-align: center;
+        margin-top: 10px;
+    }
+    header h2{
+        text-align: center;
+    }
+    .products{
+        grid-template-columns: repeat(2, 1fr);
+        gap:10px;
+        margin-left: 40px;
+        
+    }
+
+    .card{
+        width: 250px;
+        padding: 5px;
+        margin-left: 40px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    a{
+        padding-left: 0px;
+    }
+
+    .products{
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    
+    .card{
+        width: 250px;
+        padding: 5px;
+        margin-left: 80px;
+    }
+}
