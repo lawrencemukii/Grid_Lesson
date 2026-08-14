@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background-color: #3e2723;
+    color: whitesmoke;
+}
+
+nav{    
+    text-align: right;
+}
+
+a{
+    text-decoration: none;
+    padding: 0 20px 0 20px;
+    font-size: 18px;
+    color: whitesmoke;;
+}
+
+.hero{  
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.content > h1{
+    font-size: 60px;
+    color: #3e2723;
+}
+
+.content > p{
+    font-size: 30px;
+    font-family:"Comic Sans MS", "Brush Script MT", cursive;
+    padding: 15px 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+
+  background-color: #8d6e63;
+  color: #fff;
+
+  font-size: 18px;
+  cursor: pointer;
+
+  transition: 0.5s;
+}
+
+button:hover {
+    color: #fff;    
+    background-color: #5d4037;
+
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+
+#coffeepic{
+    text-align: right;    
+}
+
+#coffeepic > img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items:center;
+    text-align: center;
+    padding: 20px;
+    margin: 50px;
+}
+
+.card{
+    background-color: antiquewhite;
+    border-radius: 20px;
+    margin: 0 0 0 75px ;
+    padding: 20px;
+    width: 300px;
+
+    align-items:center;
+    text-align: center;
+
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+
+.card > h2{
+    font-family: 'Patrick Hand', cursive;
+    padding: 20px;
+}
+
+.card > p{
+    font-family:"Comic Sans MS", "Brush Script MT", cursive;
+    font-size: 13px;
+}
+
+.card:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+footer {
+    padding: 15px;
+    background-color: #3e2723;
+
+    text-align: center;
+
+    color: #fff;
+}
